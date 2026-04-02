@@ -1,0 +1,16 @@
+[console_scripts]
+node_learn = node_learning.node_learn:main
+node_object_cam = node_learning.node_object_cam:main
+node_object_picture = node_learning.node_object_picture:main
+param_cam_sub = node_learning.param_cam_sub:main
+service_adder_client = node_learning.service_adder_client:main
+service_adder_server = node_learning.service_adder_server:main
+service_object_client = node_learning.service_object_client:main
+service_object_server = node_learning.service_object_server:main
+static_tf_broadcaster = node_learning.static_tf_broadcaster:main
+tf_broadcaster = node_learning.tf_broadcaster:main
+tf_listener = node_learning.tf_listener:main
+topic_cam_pub = node_learning.topic_cam_pub:main
+topic_cam_sub = node_learning.topic_cam_sub:main
+topic_hello_pub = node_learning.topic_hello_pub:main
+topic_hello_sub = node_learning.topic_hello_sub:main

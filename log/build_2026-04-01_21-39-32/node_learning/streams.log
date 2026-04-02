@@ -1,0 +1,39 @@
+[0.555s] Invoking command in '/home/cx/Learning_ROS_note/src/node_learning': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cx/Learning_ROS_note/build/node_learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node_learning build --build-base /home/cx/Learning_ROS_note/build/node_learning/build install --record /home/cx/Learning_ROS_note/build/node_learning/install.log --single-version-externally-managed install_data
+[0.683s] running egg_info
+[0.691s] writing ../../build/node_learning/node_learning.egg-info/PKG-INFO
+[0.691s] writing dependency_links to ../../build/node_learning/node_learning.egg-info/dependency_links.txt
+[0.691s] writing entry points to ../../build/node_learning/node_learning.egg-info/entry_points.txt
+[0.691s] writing requirements to ../../build/node_learning/node_learning.egg-info/requires.txt
+[0.691s] writing top-level names to ../../build/node_learning/node_learning.egg-info/top_level.txt
+[0.710s] reading manifest file '../../build/node_learning/node_learning.egg-info/SOURCES.txt'
+[0.710s] adding license file 'LICENSE'
+[0.710s] writing manifest file '../../build/node_learning/node_learning.egg-info/SOURCES.txt'
+[0.710s] running build
+[0.710s] running build_py
+[0.711s] copying node_learning/tf_broadcaster.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+[0.711s] running install
+[0.715s] running install_lib
+[0.725s] copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/tf_broadcaster.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+[0.725s] byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/tf_broadcaster.py to tf_broadcaster.cpython-312.pyc
+[0.725s] running install_data
+[0.725s] running install_egg_info
+[0.735s] removing '/home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning-0.0.0-py3.12.egg-info' (and everything under it)
+[0.735s] Copying ../../build/node_learning/node_learning.egg-info to /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning-0.0.0-py3.12.egg-info
+[0.735s] running install_scripts
+[0.801s] Installing node_learn script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.801s] Installing node_object_cam script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing node_object_picture script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing param_cam_sub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing service_adder_client script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing service_adder_server script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing service_object_client script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing service_object_server script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing static_tf_broadcaster script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing tf_broadcaster script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing tf_listener script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing topic_cam_pub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing topic_cam_sub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing topic_hello_pub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.802s] Installing topic_hello_sub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+[0.803s] writing list of installed files to '/home/cx/Learning_ROS_note/build/node_learning/install.log'
+[0.833s] Invoked command in '/home/cx/Learning_ROS_note/src/node_learning' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/cx/Learning_ROS_note/build/node_learning/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/node_learning build --build-base /home/cx/Learning_ROS_note/build/node_learning/build install --record /home/cx/Learning_ROS_note/build/node_learning/install.log --single-version-externally-managed install_data

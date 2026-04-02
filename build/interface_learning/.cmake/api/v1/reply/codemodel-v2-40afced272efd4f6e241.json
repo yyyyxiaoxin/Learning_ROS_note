@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-430c3129310d20640974.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "interface_learning__py",
+					"jsonFile" : "directory-interface_learning__py-16f4a61d61a3b5cef00b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/cx/Learning_ROS_note/build/interface_learning/interface_learning__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "interface_learning",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_interface_learning_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_interface_learning_egg-af233078e8a175fe52d1.json",
+					"name" : "ament_cmake_python_build_interface_learning_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_copy_interface_learning::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_copy_interface_learning-c5100362a0d69d27f4b4.json",
+					"name" : "ament_cmake_python_copy_interface_learning",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning-f3bf7f36c84710a24345.json",
+					"name" : "interface_learning",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__cpp-c27fb1220f2add6797e6.json",
+					"name" : "interface_learning__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "interface_learning__py::@7b776d30253476c54d93",
+					"jsonFile" : "target-interface_learning__py-a3879e875f6b14f3dac7.json",
+					"name" : "interface_learning__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_generator_c-c604730782b96adca38b.json",
+					"name" : "interface_learning__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_generator_py-dc0ec4d1d957c0e5f017.json",
+					"name" : "interface_learning__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_generator_type_description-50b90edf9dd2dc738180.json",
+					"name" : "interface_learning__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_c-f909e8b6ff67a2cfe39f.json",
+					"name" : "interface_learning__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_cpp-cfd64a5e0bc1e3c469f6.json",
+					"name" : "interface_learning__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_fastrtps_c-d2a8573bb7422c844ccc.json",
+					"name" : "interface_learning__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_fastrtps_cpp-97c8ebc0d3311bcb993f.json",
+					"name" : "interface_learning__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_introspection_c-3813be613097ee03cd64.json",
+					"name" : "interface_learning__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning__rosidl_typesupport_introspection_cpp-289847c05712e0dc400e.json",
+					"name" : "interface_learning__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning_s__rosidl_typesupport_c-8aaaf0b8b74ad9b8ece3.json",
+					"name" : "interface_learning_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning_s__rosidl_typesupport_fastrtps_c-cb460b95d285b0f22b44.json",
+					"name" : "interface_learning_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning_s__rosidl_typesupport_introspection_c-954696f247bd6d526dac.json",
+					"name" : "interface_learning_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "interface_learning_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-interface_learning_uninstall-ca502cf4171c442371fd.json",
+					"name" : "interface_learning_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-b574a4f70fb9f63213a0.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/cx/Learning_ROS_note/build/interface_learning",
+		"source" : "/home/cx/Learning_ROS_note/src/interface_learning"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

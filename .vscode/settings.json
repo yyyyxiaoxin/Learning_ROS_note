@@ -1,0 +1,22 @@
+{
+    // C++ 配置（保留不动）
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.autocomplete": "default",
+    "C_Cpp.suggestSnippets": true,
+    "C_Cpp.errorSquiggles": "enabled",
+    "terminal.integrated.inheritEnv": true,
+
+    // "python.defaultInterpreterPath": "/usr/bin/python3",
+    // "python.autoComplete.extraPaths": [
+    //     "/home/cx/.local/lib/python3.12/site-packages",  // 👈 刚安装的 cv2 路径
+    //     "/usr/lib/python3/dist-packages",
+    //     "/opt/ros/jazzy/lib/python3.12/site-packages"
+    // ],
+    // "python.analysis.extraPaths": [
+    //     "/home/cx/.local/lib/python3.12/site-packages",  // 👈 核心！必须加
+    //     "/usr/lib/python3/dist-packages",
+    //     "/opt/ros/jazzy/lib/python3.12/site-packages"
+    // ],
+    // "python.languageServer": "Pylance",
+    // "python.analysis.typeCheckingMode": "basic"
+}

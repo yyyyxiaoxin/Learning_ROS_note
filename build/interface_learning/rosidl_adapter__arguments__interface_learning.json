@@ -1,0 +1,7 @@
+{
+  "package_name": "interface_learning",
+  "non_idl_tuples": [
+    "/home/cx/Learning_ROS_note/src/interface_learning:srv/AddTwoInt.srv",
+    "/home/cx/Learning_ROS_note/src/interface_learning:srv/GetObjectPosition.srv"
+  ]
+}

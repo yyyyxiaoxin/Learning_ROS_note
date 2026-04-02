@@ -1,0 +1,71 @@
+running egg_info
+creating ../../build/node_learning/node_learning.egg-info
+writing ../../build/node_learning/node_learning.egg-info/PKG-INFO
+writing dependency_links to ../../build/node_learning/node_learning.egg-info/dependency_links.txt
+writing entry points to ../../build/node_learning/node_learning.egg-info/entry_points.txt
+writing requirements to ../../build/node_learning/node_learning.egg-info/requires.txt
+writing top-level names to ../../build/node_learning/node_learning.egg-info/top_level.txt
+writing manifest file '../../build/node_learning/node_learning.egg-info/SOURCES.txt'
+reading manifest file '../../build/node_learning/node_learning.egg-info/SOURCES.txt'
+adding license file 'LICENSE'
+writing manifest file '../../build/node_learning/node_learning.egg-info/SOURCES.txt'
+running build
+running build_py
+creating /home/cx/Learning_ROS_note/build/node_learning/build
+creating /home/cx/Learning_ROS_note/build/node_learning/build/lib
+creating /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/node_object_picture.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/topic_hello_pub.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/__init__.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/service_adder_client.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/topic_cam_sub.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/topic_cam_pub.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/topic_hello_sub.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/node_object_cam.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/node_learn.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+copying node_learning/service_adder_server.py -> /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning
+running install
+running install_lib
+creating /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/node_object_picture.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/topic_hello_pub.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/__init__.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/service_adder_client.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/topic_cam_sub.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/topic_cam_pub.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/topic_hello_sub.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/node_object_cam.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/node_learn.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+copying /home/cx/Learning_ROS_note/build/node_learning/build/lib/node_learning/service_adder_server.py -> /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/node_object_picture.py to node_object_picture.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/topic_hello_pub.py to topic_hello_pub.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/__init__.py to __init__.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/service_adder_client.py to service_adder_client.cpython-312.pyc
+  File "/home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/service_adder_client.py", line 7
+    def __init__(self,name)
+                           ^
+SyntaxError: expected ':'
+
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/topic_cam_sub.py to topic_cam_sub.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/topic_cam_pub.py to topic_cam_pub.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/topic_hello_sub.py to topic_hello_sub.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/node_object_cam.py to node_object_cam.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/node_learn.py to node_learn.cpython-312.pyc
+byte-compiling /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/service_adder_server.py to service_adder_server.cpython-312.pyc
+running install_data
+creating /home/cx/Learning_ROS_note/install/node_learning/share/ament_index
+creating /home/cx/Learning_ROS_note/install/node_learning/share/ament_index/resource_index
+creating /home/cx/Learning_ROS_note/install/node_learning/share/ament_index/resource_index/packages
+copying resource/node_learning -> /home/cx/Learning_ROS_note/install/node_learning/share/ament_index/resource_index/packages
+copying package.xml -> /home/cx/Learning_ROS_note/install/node_learning/share/node_learning
+running install_egg_info
+Copying ../../build/node_learning/node_learning.egg-info to /home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning-0.0.0-py3.12.egg-info
+running install_scripts
+Installing node_learn script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing node_object_cam script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing node_object_picture script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing topic_cam_pub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing topic_cam_sub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing topic_hello_pub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+Installing topic_hello_sub script to /home/cx/Learning_ROS_note/install/node_learning/lib/node_learning
+writing list of installed files to '/home/cx/Learning_ROS_note/build/node_learning/install.log'

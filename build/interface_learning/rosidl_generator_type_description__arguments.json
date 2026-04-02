@@ -1,0 +1,12 @@
+{
+  "package_name": "interface_learning",
+  "output_dir": "/home/cx/Learning_ROS_note/build/interface_learning/rosidl_generator_type_description/interface_learning",
+  "idl_tuples": [
+    "/home/cx/Learning_ROS_note/build/interface_learning/rosidl_adapter/interface_learning:srv/AddTwoInt.idl",
+    "/home/cx/Learning_ROS_note/build/interface_learning/rosidl_adapter/interface_learning:srv/GetObjectPosition.idl"
+  ],
+  "include_paths": [
+    "service_msgs:/opt/ros/jazzy/share/service_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces"
+  ]
+}

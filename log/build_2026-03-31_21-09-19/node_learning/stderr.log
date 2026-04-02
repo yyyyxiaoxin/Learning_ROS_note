@@ -1,0 +1,5 @@
+  File "/home/cx/Learning_ROS_note/install/node_learning/lib/python3.12/site-packages/node_learning/service_adder_client.py", line 7
+    def __init__(self,name)
+                           ^
+SyntaxError: expected ':'
+
